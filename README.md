@@ -88,22 +88,6 @@ A lightweight Vesta demo sample is included in this repository for reproducibili
 
 ---
 
-## Additional Visual Results
-
-### SOM U-Matrix visualisation
-![SOM U-Matrix](assets/vesta_som_umatrix.png)
-
-### SHAP summary for suspicious behaviour
-![SHAP Summary](assets/fp_shap_summary.png)
-
-### Surrogate model confusion matrix
-![Confusion Matrix](assets/surrogate_confusion_matrix.png)
-
-### Baseline comparison
-![Baseline Comparison](assets/baseline_comparison_extended_final.png)
-
----
-
 ## Repository Structure
 
 ```text
