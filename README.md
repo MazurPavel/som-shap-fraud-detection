@@ -16,7 +16,7 @@ The framework combines behavioural clustering, surrogate modelling, and feature-
 
 ## Interactive Demo
 
-Below is a preview of the interactive Streamlit demo included in this repository.
+Below is a preview of the interactive Streamlit demo included in this repository, showing transaction-level fraud inspection and SHAP-based reasoning.
 
 ![Demo preview](assets/demo/demo.gif)
 
@@ -35,6 +35,17 @@ The demo supports transaction-level inspection with:
 - **SHAP-based explanation layer** for local feature attribution
 - **Interactive Streamlit demo** for transaction-level exploration
 - **Cross-dataset evaluation** across CreditCard, PaySim, and Vesta
+
+---
+
+## Tech Stack
+
+- Python
+- Streamlit
+- Self-Organizing Maps (MiniSom)
+- XGBoost
+- SHAP
+- Pandas / NumPy / Scikit-learn
 
 ---
 
@@ -77,13 +88,13 @@ A lightweight Vesta demo sample is included in this repository for reproducibili
 
 ## Example Outputs
 
-### High-risk transaction example
+### High-risk transaction
 ![High Risk Example](assets/demo/high-risk.png)
 
-### Normal transaction example
+### Normal transaction
 ![Normal Example](assets/demo/normal-transaction.png)
 
-### Detailed SHAP feature impact table
+### SHAP feature impact table
 ![Feature Impact Table](assets/demo/feature-impact-table.png)
 
 ---
@@ -96,22 +107,34 @@ The repository includes:
 - a Streamlit demo with lightweight demo data
 - scripts and saved model artefacts
 
-Run Locally
+```md
+## Run Locally
+
+Clone the repository:
+
+```bash
 git clone https://github.com/MazurPavel/som-shap-fraud-detection.git
 cd som-shap-fraud-detection
 cd demo/som-shap-demo
+
+Run the Streamlit app:
 streamlit run app.py
 
-Results Summary
+Then open the local interface in your browser:
+http://localhost:8501
+
+```md
+## Results Summary
 
 - interpretable fraud pattern discovery in an unsupervised setting
 - meaningful SHAP explanations for suspicious transactions
 - visual comparison against classical baselines
 - support for false-positive analysis
 - cross-domain evaluation across multiple datasets
-- A central goal of the project is to show that unsupervised fraud detection does not have to be a black box.
 
-Future Work
+A central goal of the project is to show that unsupervised fraud detection does not have to remain a black box.
+
+## Future Work
 
 - real-time or streaming fraud detection
 - faster explainability pipelines for larger datasets
@@ -119,6 +142,7 @@ Future Work
 - hybrid SOM + sequence-based architectures
 - analyst-in-the-loop workflows
 
-Author
+## Author
 
-Pavel Mazur
+Pavel Mazur  
+GitHub: [MazurPavel](https://github.com/MazurPavel)
