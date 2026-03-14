@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Large model files (DO NOT PUSH)
+*.pkl
+*.pickle
+*.model
+*.sav
+
+# Large data files
+*.csv
+
+# IDE
+.idea/
+
+# Streamlit cache
+.streamlit/
+
+# Jupyter
+.ipynb_checkpoints/

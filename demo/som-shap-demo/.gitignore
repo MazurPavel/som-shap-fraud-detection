@@ -1,0 +1,17 @@
+# Python / IDE
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+*.tmp
+*.swp
+.idea/
+.vscode/
+.venv/
+
+# Large raw dataset (>100MB) - НЕ отслеживаем
+data/vesta_sample_numeric.csv
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
