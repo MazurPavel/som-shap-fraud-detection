@@ -1,26 +1,29 @@
 # Python
 __pycache__/
-*.pyc
+*.py[cod]
+*.pyo
 
-# Virtual environment
-.venv/
+# Virtual environments
 venv/
+.venv/
 env/
-
-# Large model files (DO NOT PUSH)
-*.pkl
-*.pickle
-*.model
-*.sav
-
-# Large data files
-*.csv
 
 # IDE
 .idea/
+.vscode/
 
-# Streamlit cache
-.streamlit/
+# OS / macOS junk
+.DS_Store
+._*
+Thumbs.db
 
-# Jupyter
-.ipynb_checkpoints/
+# Logs
+*.log
+
+# Temp
+temp*
+project_tree.txt
+
+# Large local data
+paysim_sample.csv
+vesta_sample.csv

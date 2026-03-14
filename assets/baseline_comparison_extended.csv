@@ -1,0 +1,5 @@
+Model,Precision,Recall,F1-Score,Runtime (s),Explainability
+SOM + SHAP (Surrogate),0.957,0.430,0.593,110,High (SHAP-based interpretability)
+Isolation Forest,0.310,0.220,0.260,9,None
+DBSCAN,0.190,0.170,0.180,7,None
+Autoencoder,0.124,0.184,0.148,49,Medium (Reconstruction Error)
